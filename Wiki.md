@@ -7,14 +7,14 @@
 > * Fixed Quest text main story line
 
 **Dictionary**
-* 剑士 = Blade Master
-* 拳师 = Kungfu Master
-* 气功师 = Force Master
-* 力士 = Destroyer
-* 召唤师 = Summoner
-* 刺客 = Assassin
-* 灵剑士 = Blade Dancer
-* 咒术师 = Warlock
++ 剑士 = Blade Master
++ 拳师 = Kungfu Master
++ 气功师 = Force Master
++ 力士 = Destroyer
++ 召唤师 = Summoner
++ 刺客 = Assassin
++ 灵剑士 = Blade Dancer
++ 咒术师 = Warlock
 
 
 
