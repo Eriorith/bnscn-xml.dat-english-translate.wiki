@@ -1,0 +1,27 @@
+# Translated xml.dat Blade & Soul chinese to english based on NA/EU Wiki!
+
+## {Work in progress and incomplete}
+
+## Fiture:
+**UI translated to english**
+_**Translated all desc & skill name based on bnstree.com**_
+***
+
+### Dictionary
+剑士 = Blade Master
+拳师 = Kungfu Master
+气功师 = Force Master
+力士 = Destroyer
+召唤师 = Summoner
+刺客 = Assassin
+灵剑士 = Blade Dancer
+咒术师 = Warlock
+八卦牌 = Soul Shield
+
+
+
+
+### Thanks to:
+- RogerUP13 [https://github.com/RogerUP13/bns-xml-editor]
+- ronny1982 [http://www.bladeandsouldojo.com/topic/71574-release-bnsdat-xmldat-de-compression-tool/]
+- Tetranoid [http://forum.mmosharks.ru/threads/Gajd-rusifikacii-lyubyh-lokalizacij-1692-1-1.html]
