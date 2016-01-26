@@ -4,7 +4,7 @@
 > **Fiture:**
 > * 90% UI translated to english
 > * _Translated all desc & skill name based on bnstree.com (will be removed)_
-> * Fixed Quest text main story line
+> * Fixed text Quest main story line
 > * Fixed Dungeons name
 
 **Dictionary**
