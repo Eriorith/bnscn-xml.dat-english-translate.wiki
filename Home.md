@@ -18,6 +18,7 @@
 + 刺客 = Assassin
 + 灵剑士 = Blade Dancer
 + 咒术师 = Warlock
++ 气宗 = Soul Fighter
 + 伤害 = Damage
 + 击退 = Knockback
 + 击倒 = Knockdown
@@ -46,10 +47,6 @@
 + 海蛇补给基地 = Blackram Supply Chain
 + 冰雪射击场 = Frigid Arsenal
 
-***
-**Screenshot:**
-
-[[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/2016012606.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_004.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_005.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_016.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160125_008.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160125_010.jpg]]
 
 ***
  **Thanks to:**
