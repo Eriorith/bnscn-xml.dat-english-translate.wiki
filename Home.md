@@ -19,15 +19,13 @@
 + 灵剑士 = Blade Dancer
 + 咒术师 = Warlock
 + 气宗 = Soul Fighter
-
-
-+ 伤害 = Damage
 + 击退 = Knockback
 + 击倒 = Knockdown
 + 闪避 = Evade
 + 眩晕 = Stun
 + 崩坏 = Dizzy
 + 虚弱 = Daze
++ 伤害 = Damage
 + 无法移动 = Snare
 + 降低移动速度 = Movement Speed Reduction
 + 解除异常状态 = Remove Status Effects
