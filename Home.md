@@ -19,6 +19,8 @@
 + 灵剑士 = Blade Dancer
 + 咒术师 = Warlock
 + 气宗 = Soul Fighter
+
+
 + 伤害 = Damage
 + 击退 = Knockback
 + 击倒 = Knockdown
