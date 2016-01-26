@@ -16,8 +16,7 @@
 + 灵剑士 = Blade Dancer
 + 咒术师 = Warlock
 
-
-
+[[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/2016012606.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_004.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_005.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160124_016.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160125_008.jpg]][[https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160125_010.jpg]]
 
 
 > **Thanks to:**
