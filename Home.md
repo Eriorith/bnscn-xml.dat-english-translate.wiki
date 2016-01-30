@@ -1,11 +1,12 @@
 # Translated xml.dat Blade & Soul chinese to english based on B&S NA
-### {Work in progress and incomplete}
+### {95% Work in progress and incomplete}
 
  **Fiture:**
- * 90% UI translated to english
- * _Translated all desc & skill name based on bnstree.com (will be removed)_
- * Fixed text Quest main story line
+ * UI translated to english
+ * _Translated all desc & skill name (fixed)_
+ * Fixed text Quest main story line level 1-50
  * Fixed Dungeons name
+ * _Optimization on a text frame_
 
 
 ***
