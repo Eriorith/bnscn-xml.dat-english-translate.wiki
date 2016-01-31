@@ -7,6 +7,7 @@
  * Fixed text Quest main story line level 1-50
  * Fixed Dungeons name
  * _Optimization on text frame_
+ * add english subtitle
 
 
 ***
