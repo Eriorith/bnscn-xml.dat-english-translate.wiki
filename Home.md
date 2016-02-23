@@ -20,7 +20,7 @@
 + 刺客 = Assassin
 + 灵剑士 = Blade Dancer
 + 咒术师 = Warlock
-+ 气宗 = Soul Fighter
++ 气宗 = Chi Master
 + 击退 = Knockback
 + 击倒 = Knockdown
 + 闪避 = Evade
@@ -49,6 +49,15 @@
 + 海蛇补给基地 = Blackram Supply Chain
 + 冰雪射击场 = Frigid Arsenal
 
+***
+**Screenshot**
+
+![](https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160223_000.jpg)
+![](https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160223_002.jpg)
+![](https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160223_003.jpg)
+![](https://github.com/Eriorith/bnscn-xml.dat-english-translate/blob/master/img/Screenshot_160223_008.jpg)
+
+[[Old Picture|https://github.com/Eriorith/bnscn-xml.dat-english-translate/tree/master/img]]
 
 ***
  **Thanks to:**
