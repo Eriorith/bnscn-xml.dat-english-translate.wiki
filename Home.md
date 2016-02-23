@@ -3,10 +3,10 @@
 
  **Fiture:**
  * UI translated to english
- * _Translated all desc & skill name (fixed)_
+ * Translated all desc & skill name (fixed)
  * Fixed text Quest main story line level 1-50
  * Fixed Dungeons name
- * _Optimization on text frame_
+ * UI optimization text frame
  * add english subtitle
 
 
